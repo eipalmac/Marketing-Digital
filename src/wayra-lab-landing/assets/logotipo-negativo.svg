@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220">
+<g transform="translate(100,100) rotate(0) scale(0.4545)"><path d="M0,0 C 22,-14 50,-42 42,-88 C 38,-108 14,-112 2,-98 C -8,-86 -4,-58 9,-34 C 16,-20 10,-8 0,0 Z" fill="#FFFFFF" fill-opacity="1"/></g>
+<g transform="translate(100,100) rotate(60) scale(0.4545)"><path d="M0,0 C 22,-14 50,-42 42,-88 C 38,-108 14,-112 2,-98 C -8,-86 -4,-58 9,-34 C 16,-20 10,-8 0,0 Z" fill="#FFFFFF" fill-opacity="0.55"/></g>
+<g transform="translate(100,100) rotate(120) scale(0.4545)"><path d="M0,0 C 22,-14 50,-42 42,-88 C 38,-108 14,-112 2,-98 C -8,-86 -4,-58 9,-34 C 16,-20 10,-8 0,0 Z" fill="#FFFFFF" fill-opacity="0.85"/></g>
+<g transform="translate(100,100) rotate(180) scale(0.4545)"><path d="M0,0 C 22,-14 50,-42 42,-88 C 38,-108 14,-112 2,-98 C -8,-86 -4,-58 9,-34 C 16,-20 10,-8 0,0 Z" fill="#FFFFFF" fill-opacity="0.4"/></g>
+<g transform="translate(100,100) rotate(240) scale(0.4545)"><path d="M0,0 C 22,-14 50,-42 42,-88 C 38,-108 14,-112 2,-98 C -8,-86 -4,-58 9,-34 C 16,-20 10,-8 0,0 Z" fill="#FFFFFF" fill-opacity="1"/></g>
+<g transform="translate(100,100) rotate(300) scale(0.4545)"><path d="M0,0 C 22,-14 50,-42 42,-88 C 38,-108 14,-112 2,-98 C -8,-86 -4,-58 9,-34 C 16,-20 10,-8 0,0 Z" fill="#FFFFFF" fill-opacity="0.7"/></g>
+<text x="210" y="105" font-family="Montserrat, 'Poppins', sans-serif" font-weight="800" font-size="58" letter-spacing="1" fill="#FFFFFF">WAYRA-LAB</text>
+<line x1="212" y1="130" x2="330" y2="130" stroke="#CFE2F3" stroke-width="2"/>
+<text x="340" y="136" font-family="Poppins, sans-serif" font-weight="600" font-size="14.5" letter-spacing="1.6" fill="#CFE2F3">EL VIENTO DE LA TRANSFORMACI&#211;N DIGITAL</text>
+</svg>
